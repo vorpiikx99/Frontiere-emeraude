@@ -992,6 +992,52 @@ img.ico.ty{width:1.3em;height:1.3em;vertical-align:-.3em;filter:drop-shadow(0 1p
 .tg{width:52px;height:28px;border-radius:14px;border:0;background:#111;box-shadow:inset 0 0 0 2px #6a5a3a;position:relative;cursor:pointer}
 .tg i{position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:linear-gradient(#bbb,#777);transition:left .15s}
 .tg.on{background:linear-gradient(#3cb43c,#1f7a22)}.tg.on i{left:27px;background:linear-gradient(#fff6c0,#f0c040)}
+
+/* ===== Préparation & allié (v59) ===== */
+#app[data-scr=prep] .prow.big{display:flex;justify-content:center;gap:7%;margin:10px 0 8px}
+#app[data-scr=prep] .prow.big .pport{width:39%;aspect-ratio:1.25/1 !important;height:auto !important}
+.pport{overflow:visible !important;border-radius:6px !important;background:radial-gradient(ellipse at 50% 65%,color-mix(in srgb,var(--tc,#3a4a6a) 55%,#1a1a22),#0e121c 78%) !important;box-shadow:0 0 0 2px #1a1206,0 0 0 4px #b08a3e,0 0 0 5px #3a2a10,inset 0 0 0 2px #e8c87a55,inset 0 0 18px #000c,0 4px 10px #000a !important}
+.pport::before{content:"";position:absolute;inset:3px;border:1px solid #f0d89055;border-radius:4px;pointer-events:none;z-index:2}
+.pport::after{content:"";position:absolute;inset:0;border-radius:6px;pointer-events:none;background:radial-gradient(circle at 20% 80%,color-mix(in srgb,var(--tc,#fff) 70%,#fff0) 0 1px,transparent 2px),radial-gradient(circle at 78% 70%,color-mix(in srgb,var(--tc,#fff) 70%,#fff0) 0 1.5px,transparent 2.5px),radial-gradient(circle at 85% 30%,color-mix(in srgb,var(--tc,#fff) 60%,#fff0) 0 1px,transparent 2px),radial-gradient(circle at 12% 40%,color-mix(in srgb,var(--tc,#fff) 60%,#fff0) 0 1px,transparent 2px);opacity:.9}
+.pport.ally{box-shadow:0 0 0 2px #1a1206,0 0 0 4px #b08a3e,0 0 0 5px #3a2a10,inset 0 0 0 2px #7ad8ff55,inset 0 0 18px #000c,0 4px 10px #000a !important}
+.pport .eic{top:6px !important;left:6px !important}
+.prow.big .pport .eic img{width:26px !important;height:26px !important}
+.pport .plv{font:min(4.6vw,19px) "Lilita One",sans-serif !important;color:#ffd75a !important;bottom:4px !important;z-index:3}
+.prow.big .pport .spr{margin-bottom:16px !important}
+.pport .ptag.rib{position:absolute;top:-13px;left:50% !important;right:auto !important;transform:translateX(-50%) !important;z-index:4;padding:3px 16px 4px;font:min(4.2vw,17px) "Lilita One",sans-serif;color:#fff1c0 !important;background:linear-gradient(#ff8a3a,#d0521a 55%,#9a3010);clip-path:polygon(0 0,100% 0,94% 50%,100% 100%,0 100%,6% 50%);box-shadow:none;white-space:nowrap}
+.pport .ptag.rib.ami{background:linear-gradient(#5ad06a,#2a9a3a 55%,#16642a);color:#eaffd8 !important}
+.prow:not(.big) .pport .ptag.rib{font-size:10px;padding:1px 7px 2px;top:-8px}
+.pport.empty{display:flex;align-items:center;justify-content:center;color:#d8c08a !important}
+.ptab.br{background:linear-gradient(#a88a58,#6a5230 48%,#4a3820 52%,#5e4a2c) !important}
+.prow:not(.big){grid-template-columns:repeat(6,minmax(0,1fr)) !important;gap:6px !important;padding:8px 4px 0}
+.prow:not(.big) .pport .spr{margin-bottom:14px !important}
+.pitems{grid-template-columns:repeat(5,minmax(0,1fr)) !important;padding:10px 8px !important}
+.pit{background:linear-gradient(#2c3240,#171b26) !important;box-shadow:0 0 0 2px #1a1206,0 0 0 3px #9a7a3e,inset 0 0 0 2px #000,inset 0 0 12px #000c !important;border-radius:6px !important}
+.pit .icimg{width:64%;aspect-ratio:1;background:center/contain no-repeat;image-rendering:auto;filter:drop-shadow(0 2px 2px #000a);margin-top:4px}
+.pit .nm{font:min(2.6vw,11px) "Lilita One",sans-serif !important;color:#fff;margin:1px 2px 4px}
+.pit .cnt{font:min(4vw,16px) "Lilita One",sans-serif !important}
+.pit.e i{position:absolute;inset:8px;border:1px solid #6a5a3a88;border-radius:3px;background:repeating-linear-gradient(90deg,#0000 0 7px,#8a7a5a33 7px 9px) top/100% 5px no-repeat,repeating-linear-gradient(90deg,#0000 0 7px,#8a7a5a33 7px 9px) bottom/100% 5px no-repeat}
+.pit.e i::before{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;transform:translate(-50%,-50%) rotate(45deg);border:1px solid #8a7a5a55}
+.pen{font:min(5.4vw,22px) "Lilita One",sans-serif !important;color:#ffb81a !important;text-align:center;min-width:72px}
+.pen b{font-size:min(11vw,44px) !important;line-height:1}
+.pen small{font:min(4vw,16px) "Lilita One",sans-serif !important;color:#fff !important}
+.bfbtn.pstb{flex:1;display:grid;place-items:center;padding:0 !important}
+.pgold{display:block;width:90%;white-space:nowrap;padding:4% 2%;border-style:solid;border-width:14px 18px;border-image:var(--u-bgold) 40 50 fill/14px 18px stretch;font:min(5.6vw,25px)/1 "Lilita One",sans-serif;color:#fff8e0;text-align:center;filter:drop-shadow(0 4px 6px #000c)}
+.bfbtn.pstb:active .pgold{transform:translateY(2px)}
+/* allié */
+.alb{margin:4px 0 8px}
+.alpanel{position:relative;margin:0 -4px;padding:14px 14px 16px;background:linear-gradient(#2a241c,#1c1914);border-radius:8px;box-shadow:0 0 0 2px #120c04,0 0 0 4px #8a6a32,0 0 0 5px #2a1e0c,inset 0 0 0 2px #d8b46a44,inset 0 0 30px #000a}
+.alh{display:flex;align-items:center;gap:8px;font:min(6.6vw,27px) "Lilita One",sans-serif;color:#f6d890;padding-bottom:8px;border-bottom:2px solid #8a6a3266;margin-bottom:8px}
+.alh span{font-size:.95em;filter:sepia(1) saturate(3) hue-rotate(-10deg) brightness(1.1)}
+.ald{font:15px/1.35 "Trebuchet MS",sans-serif;color:#f0e8d8;margin-bottom:10px}
+.alc{display:flex;align-items:center;gap:12px;padding:12px;margin:10px 0;cursor:pointer;background:linear-gradient(#323844,#22272f);border-radius:6px;box-shadow:0 0 0 2px #120c04,0 0 0 3px #9a7a3e,inset 0 0 0 1px #e8c87a33,inset 0 0 16px #000a}
+.alc:active{transform:scale(.98)}
+.alp{flex:none;width:30%;aspect-ratio:1.1;display:grid;place-items:center;border-radius:6px;background:#1a1e26;box-shadow:inset 0 0 0 2px #000,inset 0 0 0 3px #4a4a50,inset 0 0 12px #000}
+.aln{font:min(4.4vw,18px) "Trebuchet MS",sans-serif;color:#eee}.aln b{font:min(5vw,21px) "Lilita One",sans-serif;color:#f0c060}
+.alf{font:min(4vw,16px) "Trebuchet MS",sans-serif;color:#d0ccc4;margin:2px 0}
+.all{font:min(4vw,16px)/1.25 "Trebuchet MS",sans-serif;color:#f6d890;display:flex;gap:6px;align-items:flex-start}
+.all .crown{flex:none}
+.alno{display:block;width:100%;margin-top:12px;font-size:min(5.4vw,22px) !important}
 </style>
 </head>
 <body>
@@ -1259,7 +1305,7 @@ function renderRaid(){
    <div class="rinf"><b class="ol">${SP[sp].n}</b><span class="ol">${elIc(sp)} ${SP[sp].t.map(t=>TYPES[t].n).join(" / ")} · Nv ${rd.lv}</span><small class="ol">${op?(done?`✓ Vaincu ×${done}`:'1ʳᵉ victoire : +10 💎'):'🔒 Bats le boss de '+reqR}</small></div><span class="rgo ol">${op?'›':'🔒'}</span></div>`;}).join('');
  screenEl.querySelectorAll('.rbg').forEach(el=>themeCanvas(el,el.dataset.th));
  screenEl.querySelectorAll('[data-rd]').forEach(el=>el.onclick=()=>{const rd=RAIDS.find(x=>x.id===el.dataset.rd);if(!raidOpen(rd)){toast(`Bats d'abord le boss de ${REGIONS[+rd.req[0]].n}`);return;}sfx('tap');
-  allyPicker(al=>{prepCfg={tp:{raid:rd.id},ally:al,name:'Raid · '+SP[IDX[rd.k]].n,sub:'Raid légendaire',cost:RAID_COST,back:'raid'};go('prep');});});
+  allyPicker(al=>{prepCfg={tp:{raid:rd.id},ally:al,name:'Raid · '+SP[IDX[rd.k]].n,sub:'Raid légendaire',cost:RAID_COST,back:'raid'};go('prep');},{title:'Raid légendaire',r:4});});
 }
 function dropRate(e){if(e.boss)return B&&B.raid?0.03:0;const n=famEvos(SP[e.s].k);return n===0?0.10:n===1?0.05:0.01;}
 function canEvolve(u){return evoTargets(u).length&&u.lv>=maxLv(u);}
@@ -1463,11 +1509,11 @@ function useEnergy(cost,fn){
  $('#ec',sh).onclick=closeModal;$('#er',sh).onclick=()=>{G.gems--;G.en=maxEn();G.enT=Date.now();save();closeModal();refreshTop();sfx('heal');useEnergy(cost,fn);};
 }
 const stageCost=(r,s)=>3+r+(s===4?2:0);
-const TAB={gifts:'home',raid:'home',prep:'quests',options:'options',arena:'town',workshop:'town',missions:'home',fuse:'units',evo:'units',home:'home',units:'units',ulist:'units',squad:'units',town:'town',temple:'town',bag:'town',quests:'quests',stages:'quests',summon:'summon'};
+const TAB={ally:'quests',gifts:'home',raid:'home',prep:'quests',options:'options',arena:'town',workshop:'town',missions:'home',fuse:'units',evo:'units',home:'home',units:'units',ulist:'units',squad:'units',town:'town',temple:'town',bag:'town',quests:'quests',stages:'quests',summon:'summon'};
 function titleBar(t,back){return `<div class="tbar"><button class="back ol" data-back="${back}">Retour</button><div class="ttl">${t}</div></div>`;}
 function bindBack(){screenEl.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>{sfx('tap');go(b.dataset.back);});}
 function go(s){setTimeout(()=>Music.sync(),0);screenEl.classList.toggle('dark',s==='home');$('#app').classList.toggle('home',s==='home');$('#app').dataset.scr=s;$('#topbar').style.height='';if(s==='squad'&&curScreen!=='prep'&&curScreen!=='squad')sqBack='units';curScreen=s;document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.s===TAB[s]));screenEl.scrollTop=0;render();}
-function render(){refreshTop();({home:renderHome,quests:renderQuests,summon:renderSummon,units:renderUnits,ulist:renderUList,squad:renderSquad,stages:renderStages,temple:renderTemple,town:renderTown,bag:renderBag,evo:renderEvo,fuse:renderFuse,arena:renderArena,workshop:renderWorkshop,missions:renderMissions,options:renderOptions,prep:renderPrep,raid:renderRaid,gifts:renderGifts})[curScreen]();applyDisplay();bindBack();iconize(screenEl);}
+function render(){refreshTop();({home:renderHome,quests:renderQuests,summon:renderSummon,units:renderUnits,ulist:renderUList,squad:renderSquad,stages:renderStages,temple:renderTemple,town:renderTown,bag:renderBag,evo:renderEvo,fuse:renderFuse,arena:renderArena,workshop:renderWorkshop,missions:renderMissions,options:renderOptions,prep:renderPrep,ally:renderAlly,raid:renderRaid,gifts:renderGifts})[curScreen]();applyDisplay();bindBack();iconize(screenEl);}
 
 const ICOMAP={'💎':'gem','🔶':'stone'};let _icoSrc=null;
 function iconize(root){if(!root)return;if(!_icoSrc){const cs=getComputedStyle(document.documentElement);_icoSrc={};for(const k in ICOMAP){const v=cs.getPropertyValue('--u-i-'+ICOMAP[k]).trim();_icoSrc[k]=v.slice(5,-2);}}
@@ -1710,34 +1756,34 @@ function preBattle(r,s,tp){
    <div><span>🧪</span><b>30 %</b><small>Objet</small></div>
   </div></div>
  <div class="box"><b>🐾 Unités capturables</b><div class="muted" style="color:#ccd;margin:2px 0 6px">Chance par ennemi vaincu</div>
-  <div class="capg">${cap.map(x=>`<div class="cap"><span class="eic">${ELEMS[SP[x].e].i}</span>${sprHTML(x,'icon',1.4)}<b>${pct(dropRate({s:x}))}</b><small>${SP[x].n}</small></div>`).join('')}</div></div>
+  <div class="capg">${cap.map(x=>`<div class="cap"><span class="eic">${elIc(x)}</span>${sprHTML(x,'icon',1.4)}<b>${pct(dropRate({s:x}))}</b><small>${SP[x].n}</small></div>`).join('')}</div></div>
  <div class="row" style="margin-top:8px"><button class="btn gray flex1" id="pb">Retour</button><button class="btn flex1" id="pg">Choisir un allié ›</button></div>`);
  $('#pb',sh).onclick=closeModal;
- $('#pg',sh).onclick=()=>{closeModal();allyPicker(al=>{prepCfg={r,s,tp,ally:al,name,sub,cost};go('prep');});};
+ $('#pg',sh).onclick=()=>{closeModal();allyPicker(al=>{prepCfg={r,s,tp,ally:al,name,sub,cost};go('prep');},{title:tp?sub:REGIONS[r].n,r:tp?0:r});};
 }
 let prepCfg=null;
 function renderPrep(){
  const c=prepCfg;if(!c){go('quests');return;}
  G.team=G.team.filter(id=>byId(id));const team=G.team.slice(0,5).map(byId),lead=team[0],al=c.ally;
- const port=(u,tag,cls='')=>`<div class="pport ${cls}"><span class="eic">${elIc(u.s)}</span>${tag||''}${sprHTML(u.s,'front',1.15,u.sh)}<span class="plv ol">${u.lv>=maxLv(u)?'Nv.MAX':'Nv.'+u.lv}</span></div>`;
+ const port=(u,tag,cls='')=>`<div class="pport ${cls}" style="--tc:${TYC[SP[u.s].t[0]]}"><span class="eic">${elIc(u.s)}</span>${tag||''}${sprHTML(u.s,'front',nP<=3?1.45:0.95,u.sh)}<span class="plv ol">${u.lv>=maxLv(u)?'Nv.MAX':'Nv.'+u.lv}</span></div>`;
+ const nP=team.length+1;
  const itk=Object.keys(ITEMS).filter(k=>G.items[k]>0);
- screenEl.innerHTML=`<div class="tbar"><button class="back ol" data-back="${c.back||(c.tp?'temple':'stages')}">Retour</button><div class="ttl">${c.name}</div><button class="back ol" style="margin:0 10px 0 8px" id="phome">Accueil</button></div>
+ screenEl.innerHTML=`<div class="tbar"><button class="back ol" data-back="${c.back||(c.tp?'temple':'stages')}">Retour</button><div class="ttl">${c.name}</div></div>
  <div class="prep">
   <div class="ptabs"><button class="ptab ol" id="psq">Gérer l'équipe</button><span class="psub ol">${c.sub}</span></div>
   <div class="ppanel">
    <div class="pls"><span class="lab ol">Compétence de chef ▸</span> <span class="nm ol">${SP[lead.s].n}</span><div class="tx">${lsText(lead)}</div></div>
-   <div class="prow">${team.map((u,i)=>port(u,i===0?'<span class="ptag ol">CHEF</span>':'')).join('')}${al?port({s:al.s,sh:al.sh,lv:al.lv},'<span class="ptag ami ol">AMI</span>','ally'):'<div class="pport empty" id="pal"><span class="ol">+ Allié</span></div>'}</div>
+   <div class="prow ${nP<=3?'big':''}">${team.map((u,i)=>port(u,i===0?'<span class="ptag rib ol">CHEF</span>':'')).join('')}${al?port({s:al.s,sh:al.sh,lv:al.lv},'<span class="ptag rib ami ol">AMI</span>','ally'):'<div class="pport empty" id="pal"><span class="ol">+ Allié</span></div>'}</div>
    ${al?`<div class="pls r"><span class="nm ol">${SP[al.s].n} (${al.name})</span> <span class="lab ol">◂ Compétence d'ami</span><div class="tx">${lsText({s:al.s,sh:al.sh,lv:al.lv})}</div></div>`:'<div class="pls r"><div class="tx" style="text-align:center">Aucun allié pour cette quête</div></div>'}
   </div>
-  <div class="ptabs"><button class="ptab ol" id="pit">Objets</button><button class="ptab ol" id="pall">Changer d'allié</button></div>
-  <div class="pitems">${[0,1,2,3,4].map(i=>{const k=itk[i];return k?`<div class="pit"><span class="cnt ol">×${G.items[k]}</span><span class="ic">${ITEMS[k].i}</span><span class="nm ol">${ITEMS[k].n}</span></div>`:'<div class="pit e"></div>';}).join('')}</div>
-  <div class="pgo"><div class="pen ol">Énergie <b>${c.cost}</b><small>tu as ${G.en}</small></div><button class="bfbtn" id="pstart" style="min-height:66px;font-size:24px;flex:1">Commencer la quête</button></div>
+  <div class="ptabs"><button class="ptab ol" id="pit">Objets</button><button class="ptab br ol" id="pall">Changer d'allié</button></div>
+  <div class="pitems">${[0,1,2,3,4].map(i=>{const k=itk[i];return k?`<div class="pit"><span class="cnt ol">×${G.items[k]}</span><span class="icimg" style="background-image:var(--u-ic-${k})"></span><span class="nm ol">${ITEMS[k].n}</span></div>`:'<div class="pit e"><i></i></div>';}).join('')}</div>
+  <div class="pgo"><div class="pen ol">Énergie <b>${c.cost}</b><small>tu as ${G.en}</small></div><button class="bfbtn pstb" id="pstart"><span class="pgold ol">Commencer la quête</span></button></div>
  </div>
- <div class="ticker"><span>Touche « Commencer la quête » pour partir à l'aventure ! · Les objets du sac sont utilisables en combat avec le bouton 🎒. · </span></div>`;
- $('#phome').onclick=()=>go('home');
+ `;
  $('#psq').onclick=()=>{sqBack='prep';go('squad');};
  $('#pit').onclick=()=>go('workshop');
- const ch=()=>allyPicker(a=>{prepCfg.ally=a;render();});$('#pall').onclick=ch;const pa=$('#pal');if(pa)pa.onclick=ch;
+ const ch=()=>allyPicker(a=>{prepCfg.ally=a;go('prep');});$('#pall').onclick=ch;const pa=$('#pal');if(pa)pa.onclick=ch;
  $('#pstart').onclick=()=>{const k=prepCfg;useEnergy(k.cost,()=>k.tp?startBattle(0,1,k.tp,k.ally):startBattle(k.r,k.s,null,k.ally));};
 }
 
@@ -2110,13 +2156,17 @@ function makeAllies(){
  return [0,1,2].map(i=>{const r=Math.max(2,Math.min(5,tier+(i===0?1:i===2?-1:0)));const pool=[];SP.forEach((x,k)=>{if(x.r===r)pool.push(k);});const s=pick(pool);
   return {s,sh:R()<0.08?1:0,lv:Math.max(1,Math.min(10+(r)*15,top+ri(-3,6))),name:pick(FRIENDS)+' '+ri(10,99)};});
 }
-function allyPicker(go){
- const al=makeAllies();
- const card=(a,i)=>{const u={s:a.s,sh:a.sh,lv:a.lv};return `<div class="box row" data-al="${i}" style="cursor:pointer">${sprHTML(a.s,'front',1.1,a.sh)}<div class="flex1"><b>${SP[a.s].n}</b> ${starsHTML(u)} <span class="muted" style="color:#ccd">Nv ${a.lv}</span><div class="muted" style="color:#9fd8ff">Allié de ${a.name}</div><div class="muted" style="color:#ccd">👑 ${lsText(u)}</div></div></div>`;};
- const sh=openModal(`<h2>🤝 Choisis un allié</h2><div class="muted" style="color:#ccd;margin-bottom:6px">Il rejoint ton équipe pour ce combat et ajoute sa compétence de chef.</div>
- ${al.map(card).join('')}<button class="btn gray" style="width:100%;margin-top:6px" id="noal">Partir sans allié</button>`);
- sh.querySelectorAll('[data-al]').forEach(el=>el.onclick=()=>{closeModal();go(al[+el.dataset.al]);});
- $('#noal',sh).onclick=()=>{closeModal();go(null);};
+let allyCb=null,allyList=[],allyBack='quests',allyCtx={};
+function allyPicker(cb,ctx){allyCb=cb;allyList=makeAllies();allyBack=curScreen;allyCtx=ctx||allyCtx||{};go('ally');}
+function renderAlly(){
+ const c=allyCtx,r=c.r??curRegion??0;
+ const card=(a,i)=>{const u={s:a.s,sh:a.sh,lv:a.lv};return `<div class="alc" data-al="${i}"><div class="alp">${sprHTML(a.s,'front',1.25,a.sh)}</div><div class="flex1"><div class="aln"><b class="ol">${SP[a.s].n}</b> ${starsHTML(u)} <span>Nv ${a.lv}</span></div><div class="alf">Allié de ${a.name}</div><div class="all"><span class="crown">👑</span>${lsText(u)}</div></div></div>`;};
+ screenEl.innerHTML=titleBar(c.title||REGIONS[r].n,allyBack)+`<div class="sbn alb" style="background-image:${c.banner||`var(--u-sb${r})`}"></div>
+ <div class="alpanel"><div class="alh ol"><span>🤝</span>Choisis un allié</div><div class="ald">Il rejoint ton équipe pour ce combat et ajoute sa compétence de chef.</div>
+ ${allyList.map(card).join('')}<button class="btn alno" id="noal">Partir sans allié</button></div>`;
+ bindBack();
+ screenEl.querySelectorAll('[data-al]').forEach(el=>el.onclick=()=>{sfx('tap');const f=allyCb;f&&f(allyList[+el.dataset.al]);});
+ $('#noal').onclick=()=>{sfx('tap');const f=allyCb;f&&f(null);};
 }
 function teamMods1(u,lead){
  const k=info(lead.s).ls,v=lsVal(lead)/100,same=SP[u.s].t.includes(SP[lead.s].t[0]),m={hp:1,atk:1,def:1,rec:1};
