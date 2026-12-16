@@ -1,4 +1,4 @@
-# Frontière Émeraude
+# Lunarya
 
 Prototype perso de jeu style Brave Frontier.
 
