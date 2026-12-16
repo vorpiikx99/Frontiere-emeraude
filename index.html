@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#07070a">
 <link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="Lunarya">
-<script>window.APP_V="b85e2b01be"</script>
+<script>window.APP_V="84aff07bd4"</script>
 <title>Lunarya</title><link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
 <meta name="claude:search" content="Lunarya, jeu de rôle au tour par tour en pixel art inspiré de Brave Frontier. On compose une équipe de six monstres, on touche les cartes pour attaquer et on glisse vers le haut pour lancer des attaques spéciales. Comprend des quêtes, un portail d'invocation, la fusion et l'éveil des unités.">
@@ -1047,6 +1047,34 @@ img.ico.ty{width:1.3em;height:1.3em;vertical-align:-.3em;filter:drop-shadow(0 1p
 #app{position:fixed;top:0;bottom:0;left:0;right:0;margin:0 auto;height:auto;box-sizing:border-box;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
 #app::before,#app::after{content:"";position:absolute;left:0;right:0;background:#07070a;z-index:60;pointer-events:none}
 #app::before{top:0;height:env(safe-area-inset-top)}#app::after{bottom:0;height:env(safe-area-inset-bottom)}
+
+/* index */
+.ixbtn,.dxbtn{display:block;width:100%;margin:8px 0 !important;font-size:min(4.8vw,19px) !important}
+.ixh{font:min(6vw,24px) "Lilita One",sans-serif;color:#f6d890;text-align:center}
+.ixs{font:13px/1.35 "Trebuchet MS",sans-serif;color:#e0d8c8;text-align:center;margin:4px 0 8px}
+.ixr{font:min(5vw,20px) "Lilita One",sans-serif;color:#fff;margin:12px 2px 6px;padding-bottom:4px;border-bottom:2px solid #8a6a3266}.ixr .stars{color:#ffd45a}.ixr small{font-size:12px;color:#c9b98a}
+.ixg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.ixc{position:relative;display:flex;flex-direction:column;align-items:center;padding:6px 3px 5px;border-radius:6px;background:linear-gradient(#323844,#22272f);box-shadow:0 0 0 1px #000,0 0 0 2px #8a6a3e88,inset 0 0 10px #000a;text-align:center}
+.ixc .ixp{height:44px;display:grid;place-items:center}
+.ixc b{font:12px "Lilita One",sans-serif;color:#fff;line-height:1.1;overflow-wrap:anywhere}
+.ixc span:not(.eic){font:15px "Lilita One",sans-serif;color:#ffd45a}.ixc small{font-size:10px;color:#c9e0b0}
+.ixc .eic{top:3px;left:3px}.ixc .eic img{width:14px !important;height:14px !important}
+.ixok{position:absolute;top:2px;right:4px;font-style:normal;color:#7bff7b;font-size:13px;font-weight:700}
+.dxtop{margin:4px 0 8px}.dxc{font:min(5vw,20px) "Lilita One",sans-serif;color:#fff;display:flex;align-items:baseline;gap:6px}.dxc b{color:#ffd45a;font-weight:400}.dxc small{margin-left:auto;color:#9fe0b0}
+.dxbar{height:12px;border-radius:99px;background:#0b0f18;box-shadow:0 0 0 2px #000,0 0 0 3px #8a6a3e;overflow:hidden;margin-top:6px}.dxbar i{display:block;height:100%;background:linear-gradient(#fff7b8,#ffd23a 45%,#e09a00)}
+.dxf{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:8px 0}.dxtn{margin-left:auto;color:#fff;font:15px "Lilita One",sans-serif}
+.dxty{display:flex;gap:5px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:none}.dxty::-webkit-scrollbar{display:none}
+.dxtb{flex:none;min-width:40px;height:40px;border-radius:8px;border:0;background:#1c222c;box-shadow:0 0 0 1px #000,0 0 0 2px #6a5a3a;color:#fff;font:14px "Lilita One",sans-serif;display:grid;place-items:center;padding:0 8px}
+.dxtb img{width:26px !important;height:26px !important}.dxtb.on{box-shadow:0 0 0 1px #000,0 0 0 3px #ffd45a;background:#3a3020}
+.dxg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding-bottom:16px}
+.dxi{position:relative;display:flex;flex-direction:column;align-items:center;padding:14px 2px 5px;border-radius:6px;background:linear-gradient(#262a32,#16191f);box-shadow:0 0 0 1px #000,0 0 0 2px #4a4a50;cursor:pointer;text-align:center}
+.dxi.got{background:linear-gradient(#323844,#22272f);box-shadow:0 0 0 1px #000,0 0 0 2px #9a7a3e}
+.dxi b{font:11px "Lilita One",sans-serif;color:#fff;line-height:1.1;overflow-wrap:anywhere}.dxi:not(.got) b{color:#777}
+.dxnum{position:absolute;top:2px;left:4px;font:10px "Lilita One",sans-serif;color:#c9b98a}
+.dxp{height:46px;display:grid;place-items:center}
+.sil .spr{filter:brightness(0) opacity(.55) !important}
+.dxd{text-align:center}.dxn{font:min(6vw,24px) "Lilita One",sans-serif;color:#f6d890}.dxs{display:grid;place-items:center;min-height:170px}
+.dxst{font:17px "Lilita One",sans-serif;margin:4px 0 8px}.dxl{font:14px/1.35 "Trebuchet MS",sans-serif;color:#eee;margin-top:6px}
 </style>
 </head>
 <body>
@@ -1381,7 +1409,8 @@ document.addEventListener('pointerdown',()=>{if(!window._musStarted){window._mus
 const SAVE_KEY='frontiere-emeraude-v1';
 let G=null;
 function load(){try{const t=localStorage.getItem(SAVE_KEY);if(t)G=JSON.parse(t);}catch(e){}}
-function save(){try{localStorage.setItem(SAVE_KEY,JSON.stringify(G));}catch(e){}}
+function dexSync(){if(!G)return;G.dex=G.dex||{};(G.units||[]).forEach(u=>{if(!u.mob)G.dex[u.s]=1;});}
+function save(){try{dexSync();localStorage.setItem(SAVE_KEY,JSON.stringify(G));}catch(e){}}
 function newUnit(s,lv=1,sh=0){const u={u:G.nid++,s,sh,lv,xp:0};G.units.push(u);return u;}
 const byId=id=>G.units.find(u=>u.u===id);
 
@@ -1518,11 +1547,11 @@ function useEnergy(cost,fn){
  $('#ec',sh).onclick=closeModal;$('#er',sh).onclick=()=>{G.gems--;G.en=maxEn();G.enT=Date.now();save();closeModal();refreshTop();sfx('heal');useEnergy(cost,fn);};
 }
 const stageCost=(r,s)=>3+r+(s===4?2:0);
-const TAB={ally:'quests',gifts:'home',raid:'home',prep:'quests',options:'options',arena:'town',workshop:'town',missions:'home',fuse:'units',evo:'units',home:'home',units:'units',ulist:'units',squad:'units',town:'town',temple:'town',bag:'town',quests:'quests',stages:'quests',summon:'summon'};
+const TAB={dex:'units',ally:'quests',gifts:'home',raid:'home',prep:'quests',options:'options',arena:'town',workshop:'town',missions:'home',fuse:'units',evo:'units',home:'home',units:'units',ulist:'units',squad:'units',town:'town',temple:'town',bag:'town',quests:'quests',stages:'quests',summon:'summon'};
 function titleBar(t,back){return `<div class="tbar"><button class="back ol" data-back="${back}">Retour</button><div class="ttl">${t}</div></div>`;}
 function bindBack(){screenEl.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>{sfx('tap');go(b.dataset.back);});}
 function go(s){setTimeout(()=>Music.sync(),0);screenEl.classList.toggle('dark',s==='home');$('#app').classList.toggle('home',s==='home');$('#app').dataset.scr=s;$('#topbar').style.height='';if(s==='squad'&&curScreen!=='prep'&&curScreen!=='squad')sqBack='units';curScreen=s;document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.s===TAB[s]));screenEl.scrollTop=0;render();}
-function render(){refreshTop();({home:renderHome,quests:renderQuests,summon:renderSummon,units:renderUnits,ulist:renderUList,squad:renderSquad,stages:renderStages,temple:renderTemple,town:renderTown,bag:renderBag,evo:renderEvo,fuse:renderFuse,arena:renderArena,workshop:renderWorkshop,missions:renderMissions,options:renderOptions,prep:renderPrep,ally:renderAlly,raid:renderRaid,gifts:renderGifts})[curScreen]();applyDisplay();bindBack();iconize(screenEl);}
+function render(){refreshTop();({home:renderHome,quests:renderQuests,summon:renderSummon,units:renderUnits,ulist:renderUList,squad:renderSquad,stages:renderStages,temple:renderTemple,town:renderTown,bag:renderBag,evo:renderEvo,fuse:renderFuse,arena:renderArena,workshop:renderWorkshop,missions:renderMissions,options:renderOptions,prep:renderPrep,dex:renderDex,ally:renderAlly,raid:renderRaid,gifts:renderGifts})[curScreen]();applyDisplay();bindBack();iconize(screenEl);}
 
 const ICOMAP={'💎':'gem','🔶':'stone'};let _icoSrc=null;
 function iconize(root){if(!root)return;if(!_icoSrc){const cs=getComputedStyle(document.documentElement);_icoSrc={};for(const k in ICOMAP){const v=cs.getPropertyValue('--u-i-'+ICOMAP[k]).trim();_icoSrc[k]=v.slice(5,-2);}}
@@ -1812,6 +1841,51 @@ function gates(){const e=boostEl();return [
  {id:'el',n:'Portail booster',d:'',c1:5,c10:45,el:e,boost:true,col:'#ff5a3a'},
  {id:'leg',n:"Portail d'aide",d:'Mobs d\'XP et de stats',c1:3,c10:27,mobs:true,col:'#c070ff'}];}
 let gateI=0;
+
+/* ---------- Index : taux des portails + Pokédex ---------- */
+const RRATE={std:{2:.45,3:.35,4:.16,5:.04},el:{2:.30,3:.40,4:.23,5:.07}};
+function gateRates(g){const R0=RRATE[g.boost?'el':'std'],out={};
+ for(const r of [2,3,4,5]){const p=R0[r];let pool=[];for(const d of [0,-1,1,-2,2,-3]){pool=[];SP.forEach((x,i)=>{if(x.r===r+d&&x.t.includes(g.el))pool.push(i);});if(pool.length)break;}
+  pool.forEach(i=>out[i]=(out[i]||0)+p/pool.length);}
+ return out;}
+const pctS=p=>p>=0.1?(p*100).toFixed(0)+' %':p>=0.01?(p*100).toFixed(1).replace('.',',')+' %':(p*100).toFixed(2).replace('.',',')+' %';
+function gateIndex(g){
+ dexSync();let h;
+ if(g.mobs){const T={xp:.6,hp:.1,atk:.1,def:.1,rec:.1},Z={1:.65,2:.28,3:.07};
+  h=`<div class="ixh ol">📖 Index · ${g.n}</div><div class="ixs">Mobs utilisables uniquement en fusion.</div>`+[3,2,1].map(t=>`<div class="ixr ol">${TIERN[t]} · ${pctS(Z[t])}</div><div class="ixg">${Object.keys(T).map(k=>`<div class="ixc"><div class="ixp">${sprHTML(IDX[MOBT[k].k],'icon',1.3)}</div><b>${MOBT[k].n}</b><span>${pctS(T[k]*Z[t])}</span><small>${MOBV[k][t]?(k==='xp'?'+'+fmt(MOBV.xp[t])+' XP':'+'+MOBV[k][t]+' '+MOBT[k].tag.replace('+','')):''}</small></div>`).join('')}</div>`).join('');}
+ else{const rt=gateRates(g),R0=RRATE[g.boost?'el':'std'],by={};Object.keys(rt).forEach(i=>{const r=SP[i].r;(by[r]=by[r]||[]).push(+i);});
+  h=`<div class="ixh ol">📖 Index · ${g.n}</div><div class="ixs">${TYPES[g.el].i} Type <b>${TYPES[g.el].n}</b> en ce moment · change dans ${boostLeft()}<br>Taux par invocation ×1 · ✦ chromatique 3 % · ✓ = déjà obtenu</div>`+
+  [5,4,3,2].filter(r=>by[r]).map(r=>{const tot=by[r].reduce((a,i)=>a+rt[i],0);return `<div class="ixr ol"><span class="stars">${'★'.repeat(r)}</span> · ${pctS(tot)}${Math.abs(tot-R0[r])>0.001?' <small>(étoiles voisines)</small>':''}</div><div class="ixg">${by[r].sort((a,b)=>rt[b]-rt[a]||SP[a].d-SP[b].d).map(i=>`<div class="ixc ${G.dex[i]?'got':''}"><span class="eic">${elIc(i)}</span>${G.dex[i]?'<i class="ixok">✓</i>':''}<div class="ixp">${sprHTML(i,'icon',1.3)}</div><b>${SP[i].n}</b><span>${pctS(rt[i])}</span></div>`).join('')}</div>`;}).join('');}
+ const sh=openModal(h+`<button class="btn" style="width:100%;margin-top:12px" id="ixok">Fermer</button>`);$('#ixok',sh).onclick=closeModal;
+}
+let dexF='all',dexT=null;
+function howToGet(i){const x=SP[i],L=[];
+ if(x.r>=2)L.push(`🌀 Portails normal / booster quand le type ${x.t.map(t=>TYPES[t].i+' '+TYPES[t].n).join(' ou ')} est actif`);
+ const caps=REGIONS.map((R,r)=>stagePool(R).includes(i)?R.n:null).filter(Boolean);if(caps.length)L.push('🐾 Capture (10 %) : '+caps.join(', '));
+ const boss=REGIONS.filter(R=>IDX[R.boss]===i).map(R=>R.n);if(boss.length)L.push('👑 Boss de '+boss.join(', ')+' (1 %)');
+ const rd=RAIDS.filter(r=>IDX[r.k]===i);if(rd.length)L.push('🔥 Raid légendaire (3 %)');
+ const par=EVPAR[x.k];if(par)L.push('⬆️ Évolution de '+SP[IDX[par]].n);
+ return L;}
+function dexDetail(i){const x=SP[i],got=G.dex[i];
+ const sh=openModal(`<div class="dxd"><div class="dxn ol">#${String(x.d).padStart(3,'0')} · ${got?x.n:'???'}</div><div class="dxs ${got?'':'sil'}">${sprHTML(i,'front',2.6)}</div>
+ <div style="margin:6px 0">${got?elChips(i):x.t.map(t=>`<span class="chip">${TYPES[t].i} ${TYPES[t].n}</span>`).join(' ')} <span class="stars">${'★'.repeat(x.r)}</span></div>
+ <div class="dxst ol">${got?'<span style="color:#7bff7b">✓ Obtenu</span>':'<span style="color:#ff9a7a">Pas encore obtenu</span>'}</div>
+ <div class="box" style="text-align:left"><b>Comment l'obtenir</b>${howToGet(i).map(t=>`<div class="dxl">${t}</div>`).join('')||'<div class="dxl">—</div>'}</div>
+ <button class="btn" style="width:100%" id="dxok">Fermer</button></div>`);$('#dxok',sh).onclick=closeModal;}
+function renderDex(){
+ dexSync();const n=Object.keys(G.dex).length,tot=SP.length;
+ let L=SP.map((x,i)=>i).filter(i=>(!dexT||SP[i].t.includes(dexT))&&(dexF==='all'||(dexF==='got')===!!G.dex[i]));
+ L.sort((a,b)=>SP[a].d-SP[b].d);
+ const tn=dexT?SP.filter((x,i)=>x.t.includes(dexT)&&G.dex[i]).length+' / '+SP.filter(x=>x.t.includes(dexT)).length:'';
+ screenEl.innerHTML=titleBar('Index','units')+`<div class="dxtop"><div class="dxc ol">Obtenus <b>${n}</b> / ${tot} <small>${Math.round(n/tot*100)} %</small></div><div class="dxbar"><i style="width:${n/tot*100}%"></i></div></div>
+ <div class="dxf">${[['all','Tous'],['got','Obtenus'],['miss','Manquants']].map(([k,t])=>`<button class="hbtn ${dexF===k?'on':''}" data-df="${k}">${t}</button>`).join('')}${dexT?`<span class="dxtn ol">${TYPES[dexT].n} : ${tn}</span>`:''}</div>
+ <div class="dxty"><button class="dxtb ${dexT?'':'on'}" data-dt="">Tous</button>${TYPE_L.map(t=>`<button class="dxtb ${dexT===t?'on':''}" data-dt="${t}">${TYPES[t].i}</button>`).join('')}</div>
+ <div class="dxg">${L.map(i=>{const g=G.dex[i];return `<div class="dxi ${g?'got':''}" data-dx="${i}"><span class="dxnum">#${String(SP[i].d).padStart(3,'0')}</span><div class="dxp ${g?'':'sil'}">${sprHTML(i,'icon',1.35)}</div><b>${g?SP[i].n:'???'}</b></div>`;}).join('')||'<div class="box">Aucun résultat.</div>'}</div>`;
+ bindBack();
+ screenEl.querySelectorAll('[data-df]').forEach(b=>b.onclick=()=>{dexF=b.dataset.df;sfx('tap');render();});
+ screenEl.querySelectorAll('[data-dt]').forEach(b=>b.onclick=()=>{dexT=b.dataset.dt||null;sfx('tap');render();});
+ screenEl.querySelectorAll('[data-dx]').forEach(el=>el.onclick=()=>{sfx('tap');dexDetail(+el.dataset.dx);});
+}
 function renderSummon(){
  const GT=gates(),g=GT[gateI];
  screenEl.innerHTML=titleBar("Invocation",'home')+`
@@ -1819,10 +1893,11 @@ function renderSummon(){
  <div class="bfgate" style="--gc:${g.col}" id="gate"><div class="sgate" style="--gf:${gateI===2?'sepia(.9) saturate(2.2) hue-rotate(5deg) brightness(1.05)':(g.el?TYPES[g.el].f:'none')}"><div class="sv"></div><div class="gl">${g.n.toUpperCase()}${g.el?`<small class="gsub">${TYPES[g.el].i} Type ${TYPES[g.el].n} · change dans <b id="bcd">${boostLeft()}</b></small>`:''}</div></div><div class="arch"><div class="pil l"></div><div class="pil r"></div><div class="top ol">${g.n.toUpperCase()}</div><div class="vortex"><div class="vx"></div><div class="vx v2"></div><div class="vc"></div></div></div>
 </div>
  <div class="box" style="text-align:center;line-height:1.35"><span>${g.mobs?'XP 60 % · PV / ATK / DÉF / REC 10 % chacun':g.boost?'★★ 30% · ★★★ 40% · ★★★★ 23% · ★★★★★ 7%':'★★ 45% · ★★★ 35% · ★★★★ 16% · ★★★★★ 4%'}<br><small style="color:#c9b98a">${g.mobs?'Petit 65 % · Moyen 28 % · Grand 7 % · uniquement pour la fusion':`✦ Chromatique 3% (+1★, stats +12%)`}</small></span></div>
+  <button class="btn ixbtn" id="sidx">📖 Index du portail · taux</button>
  <div class="row"><button class="sbtn" id="s1" style="--sb:var(--u-sbt1)"><b class="ol">Invoquer<br>×1</b><small class="ol">${g.c1} 💎</small></button><button class="sbtn" id="s10" style="--sb:var(--u-sbt10)"><b class="ol">Invoquer<br>×10</b><small class="ol">${g.c10} 💎 · ${g.mobs?'1 moyen':'4★'} garanti</small></button></div>`;
  screenEl.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{gateI=+b.dataset.g;sfx('tap');render();});
  clearInterval(window._bcdT);if(g.el){const e0=g.el;window._bcdT=setInterval(()=>{if(curScreen!=='summon'||!$('#bcd')){clearInterval(window._bcdT);return;}if(gates()[gateI].el!==e0&&!summoning){render();return;}$('#bcd').textContent=boostLeft();},1000);}
- $('#s1').onclick=()=>doSummon(1);$('#s10').onclick=()=>doSummon(10);
+ $('#s1').onclick=()=>doSummon(1);$('#sidx').onclick=()=>{sfx('tap');gateIndex(gates()[gateI]);};$('#s10').onclick=()=>doSummon(10);
 }
 let summoning=false;
 async function doSummon(n){
@@ -1867,8 +1942,9 @@ function renderUnits(){
   <button class="bfbtn" data-m="fusion">Fusion<small>Gagne de l'XP</small></button>
   <button class="bfbtn ${evo?'':'dim'}" data-m="evolve">Évoluer<small>${evo?evo+' prête'+(evo>1?'s':'')+' !':'Niveau max requis'}</small></button>
   <button class="bfbtn" data-m="sphere">Équiper<br>sphères<small>${(G.sph||[]).length} sphères</small></button>
-  <button class="bfbtn" data-m="sell">Vendre<br>unités</button></div>`;
- screenEl.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{sfx('tap');const m=b.dataset.m;if(m==='squad')go('squad');else{ulMode=m;sellSel.clear();go('ulist');}});
+  <button class="bfbtn" data-m="sell">Vendre<br>unités</button></div>
+  <button class="btn dxbtn" data-m="dex">📖 Index · ${(dexSync(),Object.keys(G.dex).length)} / ${SP.length}</button>`;
+ screenEl.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{sfx('tap');const m=b.dataset.m;if(m==='squad')go('squad');else if(m==='dex')go('dex');else{ulMode=m;sellSel.clear();go('ulist');}});
 }
 function renderUList(){
  let list=[...G.units].sort(unitSort==='lv'?(a,b)=>b.lv-a.lv||rar(b)-rar(a):unitSort==='el'?(a,b)=>TYPE_L.indexOf(SP[a.s].t[0])-TYPE_L.indexOf(SP[b.s].t[0])||rar(b)-rar(a):(a,b)=>rar(b)-rar(a)||b.lv-a.lv);
