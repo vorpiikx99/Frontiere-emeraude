@@ -1040,6 +1040,11 @@ img.ico.ty{width:1.3em;height:1.3em;vertical-align:-.3em;filter:drop-shadow(0 1p
 .all{font:min(4vw,16px)/1.25 "Trebuchet MS",sans-serif;color:#f6d890;display:flex;gap:6px;align-items:flex-start}
 .all .crown{flex:none}
 .alno{display:block;width:100%;margin-top:12px;font-size:min(5.4vw,22px) !important}
+
+/* plein écran iPhone (app installée) : zones sûres */
+#app{position:fixed;top:0;bottom:0;left:0;right:0;margin:0 auto;height:auto;box-sizing:border-box;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+#app::before,#app::after{content:"";position:absolute;left:0;right:0;background:#07070a;z-index:60;pointer-events:none}
+#app::before{top:0;height:env(safe-area-inset-top)}#app::after{bottom:0;height:env(safe-area-inset-bottom)}
 </style>
 </head>
 <body>
