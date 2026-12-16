@@ -1799,8 +1799,8 @@ function normalEl(){return TYPE_L[(Math.floor(Date.now()/1800000)+8)%17];}
 function rollType(r,t){for(const d of [0,-1,1,-2,2,-3]){const pool=[];SP.forEach((s,i)=>{if(s.r===r+d&&s.t.includes(t))pool.push(i);});if(pool.length)return pick(pool);}return rollSpecies(r);}
 function boostLeft(){const ms=1800000-Date.now()%1800000,m=Math.floor(ms/60000),sec=Math.floor(ms/1000)%60;return `${m}:${String(sec).padStart(2,'0')}`;}
 function gates(){const e=boostEl();return [
- {id:'std',n:'Portail normal',d:'',c1:5,c10:45,el:normalEl(),col:'#3aa0ff'},
- {id:'el',n:'Portail booster',d:'',c1:8,c10:72,el:e,boost:true,col:'#ff5a3a'},
+ {id:'std',n:'Portail normal',d:'',c1:3,c10:27,el:normalEl(),col:'#3aa0ff'},
+ {id:'el',n:'Portail booster',d:'',c1:5,c10:45,el:e,boost:true,col:'#ff5a3a'},
  {id:'leg',n:"Portail d'aide",d:'Mobs d\'XP et de stats',c1:3,c10:27,mobs:true,col:'#c070ff'}];}
 let gateI=0;
 function renderSummon(){
