@@ -1414,7 +1414,7 @@ function themeLayers(th,H=240){
 }
 const FBG={};['plains','volcano','sea','peaks','haunted','sky'].forEach(k=>{if(ASSETS['fb_'+k]){FBG[k]=new Image();FBG[k].src=ASSETS['fb_'+k];}});
 function drawTheme(ctx,th,scroll,W=320,H=240){
- const im=FBG[th];if(im&&im.complete&&im.naturalWidth){ctx.imageSmoothingEnabled=true;const iw=im.naturalWidth*H/im.naturalHeight,span=Math.max(1,iw-W),p=((scroll*0.35+span*0.15)%(2*span)+2*span)%(2*span),off=p<span?p:2*span-p;
+ const im=FBG[th];if(im&&im.complete&&im.naturalWidth){ctx.imageSmoothingEnabled=true;const iw=im.naturalWidth*H/im.naturalHeight,span=Math.max(1,iw-W),p=((span*0.85-scroll*0.35)%(2*span)+2*span)%(2*span),off=p<span?p:2*span-p;
   if(ctx.canvas&&ctx.canvas.id==='field'){ctx.clearRect(0,0,W,H);const bg=document.getElementById('fbg');if(bg){if(bg._th!==th){bg._th=th;bg.style.backgroundImage=`url("${im.src}")`;}bg.style.backgroundPositionX=(-off/iw*100*iw/(iw-W)*(iw-W)/iw)+'%';bg.style.backgroundPositionX=(-off*(bg.clientHeight/H))+'px';}ctx.imageSmoothingEnabled=false;return;}
   ctx.drawImage(im,off*im.naturalHeight/H,0,W*im.naturalHeight/H,im.naturalHeight,0,0,W,H);ctx.imageSmoothingEnabled=false;return;}
  const L=themeLayers(th,H);
