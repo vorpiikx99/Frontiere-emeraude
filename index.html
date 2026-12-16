@@ -922,6 +922,7 @@ img.ico{width:1.25em;height:1.25em;vertical-align:-.28em;display:inline-block;ob
 #ld .ldl small{display:block;font-size:15px;letter-spacing:8px;margin-top:8px;color:#7bd88a;-webkit-text-fill-color:#7bd88a}
 #ld .ldb{width:72%;max-width:340px;height:16px;border-radius:9px;background:#120e0a;box-shadow:0 0 0 2px #8a6a2a,0 0 0 4px #2a1c08,0 0 12px #000;overflow:hidden}
 #ld .ldb i{display:block;height:100%;width:0;background:linear-gradient(#fff2a0,#f0b020 55%,#b07000);box-shadow:0 0 10px #ffc840;transition:width .15s}
+#ld .ldskip{display:block;margin:16px auto 0;font-size:18px !important}#ld .ldskip[hidden]{display:none}
 #ld .ldt{font:16px "Lilita One",sans-serif;color:#e8d4a0;text-shadow:0 2px 0 #000}
 .sgate .gl .gsub{display:block;font-size:min(4vw,17px);letter-spacing:0;color:#fff;margin-top:2px}.sgate .gl .gsub b{color:#ffd86a}
 .sgate{background:none !important;filter:drop-shadow(0 6px 12px #000c) !important}
@@ -2696,18 +2697,18 @@ load();
 if(G){G.mat=migrateMats(G.mat||{});G.start=G.start||Date.now();G.mat=G.mat||{};G.items=G.items||{};if(!G.itemGift){G.itemGift=1;G.items.potion=(G.items.potion||0)+5;G.items.fiole=(G.items.fiole||0)+2;G.items.plume=(G.items.plume||0)+2;}if(G.team.length>5)G.team.length=5;G.sph=G.sph||[];G.plv=G.plv||1;G.pxp=G.pxp||0;if(G.en==null){G.en=20+G.plv;G.enT=Date.now();}if(!G.sphGift){G.sphGift=1;newSphere('force');newSphere('fruit');save();setTimeout(()=>toast('🎁 Cadeau : 2 sphères !<br><span class="muted">Équipe-les depuis la fiche d\'une unité</span>',3000),600);}}
 const KEEP=[];try{window.claude&&window.claude.use&&window.claude.use('downloads').then(d=>{window._dl=d;const b=document.getElementById('expf');if(b)b.hidden=!d;}).catch(()=>{});}catch(e){}
 (function preload(){
- const ld=document.createElement('div');ld.id='ld';ld.innerHTML='<img class="ldimg" src="'+ASSETS.lunlogo+'" alt=""><div class="ldl">LUNARYA<small>BRAVE · RPG</small></div><div class="ldb"><i id="ldi"></i></div><div class="ldt" id="ldt">Chargement… 0 %</div>';document.body.appendChild(ld);
+ const ld=document.createElement('div');ld.id='ld';ld.innerHTML='<img class="ldimg" src="'+ASSETS.lunlogo+'" alt=""><div class="ldl">LUNARYA<small>BRAVE · RPG</small></div><div class="ldb"><i id="ldi"></i></div><div class="ldt" id="ldt">Chargement… 0 %</div><button class="btn ldskip" id="ldskip" hidden>Jouer maintenant</button>';document.body.appendChild(ld);let started=0,skipR;const skipP=new Promise(r=>skipR=r);setTimeout(()=>{const b=document.getElementById('ldskip');if(b&&!started){b.hidden=false;b.onclick=()=>skipR();}},7000);
  const U=new Set();const walk=v=>{if(typeof v==='string'){if(/^(a\/|blob:|data:image)/.test(v))U.add(v);}else if(v&&typeof v==='object')for(const k in v)walk(v[k]);};walk(ASSETS);
  const L=[...U];let n=0;const tot=L.length+1;
  const step=()=>{n++;const p=Math.round(n/tot*100);$('#ldi').style.width=p+'%';$('#ldt').textContent='Chargement… '+p+' %';};
- const one=u=>new Promise(r=>{const im=new Image();KEEP.push(im);im.onload=()=>{(im.decode?im.decode():Promise.resolve()).catch(()=>{}).then(()=>{step();r();});};im.onerror=()=>{step();r();};im.src=u;});
+ const one=u=>new Promise(r=>{const im=new Image();KEEP.push(im);let d=0;const fin=()=>{if(d)return;d=1;step();r();};im.onload=()=>{Promise.race([(im.decode?im.decode():Promise.resolve()).catch(()=>{}),new Promise(z=>setTimeout(z,1500))]).then(fin);};im.onerror=fin;setTimeout(fin,15000);im.src=u;});
  const fonts=(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(step,step);
  const all=Promise.all([fonts,...L.map(one)]);
- Promise.race([all,new Promise(r=>setTimeout(r,25000))]).then(()=>{
+ Promise.race([all,skipP,new Promise(r=>setTimeout(r,25000))]).then(()=>{if(started)return;started=1;window._gameReady=1;try{window.dispatchEvent(new Event('gameready'))}catch(e){}
   if(G&&G.units&&G.units.length){go('home');}else{starterScreen();}
   requestAnimationFrame(()=>{ld.classList.add('out');setTimeout(()=>ld.remove(),500);});
  });
 })();
 </script>
-<script>try{if("serviceWorker"in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(e){}</script></body>
+<script>try{if("serviceWorker"in navigator&&location.protocol==="https:"){const g=()=>setTimeout(()=>navigator.serviceWorker.register("sw.js").catch(()=>{}),3000);window._gameReady?g():addEventListener("gameready",g,{once:true})}}catch(e){}</script></body>
 </html>
