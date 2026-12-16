@@ -1261,7 +1261,7 @@ function renderRaid(){
  screenEl.querySelectorAll('[data-rd]').forEach(el=>el.onclick=()=>{const rd=RAIDS.find(x=>x.id===el.dataset.rd);if(!raidOpen(rd)){toast(`Bats d'abord le boss de ${REGIONS[+rd.req[0]].n}`);return;}sfx('tap');
   allyPicker(al=>{prepCfg={tp:{raid:rd.id},ally:al,name:'Raid · '+SP[IDX[rd.k]].n,sub:'Raid légendaire',cost:RAID_COST,back:'raid'};go('prep');});});
 }
-function dropRate(e){if(e.boss)return B&&B.raid?0.03:0.01;const n=famEvos(SP[e.s].k);return n===0?0.10:n===1?0.05:0.01;}
+function dropRate(e){if(e.boss)return B&&B.raid?0.03:0;const n=famEvos(SP[e.s].k);return n===0?0.10:n===1?0.05:0.01;}
 function canEvolve(u){return evoTargets(u).length&&u.lv>=maxLv(u);}
 function hasMats(u,to){const c=evoCost(u,to);return (G.mat[c.el]||0)>=c.ess&&(G.mat.pierre||0)>=c.pierre&&G.zel>=c.zel;}
 function matChip(k,n,have){const ok=have==null||have>=n;return `<span class="chip" style="color:${ok?'#9fffb0':'#ff8a8a'}">${MATS[k].i} ${have!=null?have+'/':''}${n}</span>`;}
@@ -1710,7 +1710,7 @@ function preBattle(r,s,tp){
    <div><span>🧪</span><b>30 %</b><small>Objet</small></div>
   </div></div>
  <div class="box"><b>🐾 Unités capturables</b><div class="muted" style="color:#ccd;margin:2px 0 6px">Chance par ennemi vaincu</div>
-  <div class="capg">${boss!=null?`<div class="cap boss"><span class="eic">${elIc(boss)}</span>${sprHTML(boss,'icon',1.4)}<b>1 %</b><small>BOSS</small></div>`:''}${cap.map(x=>`<div class="cap"><span class="eic">${ELEMS[SP[x].e].i}</span>${sprHTML(x,'icon',1.4)}<b>${pct(dropRate({s:x}))}</b><small>${SP[x].n}</small></div>`).join('')}</div></div>
+  <div class="capg">${cap.map(x=>`<div class="cap"><span class="eic">${ELEMS[SP[x].e].i}</span>${sprHTML(x,'icon',1.4)}<b>${pct(dropRate({s:x}))}</b><small>${SP[x].n}</small></div>`).join('')}</div></div>
  <div class="row" style="margin-top:8px"><button class="btn gray flex1" id="pb">Retour</button><button class="btn flex1" id="pg">Choisir un allié ›</button></div>`);
  $('#pb',sh).onclick=closeModal;
  $('#pg',sh).onclick=()=>{closeModal();allyPicker(al=>{prepCfg={r,s,tp,ally:al,name,sub,cost};go('prep');});};
